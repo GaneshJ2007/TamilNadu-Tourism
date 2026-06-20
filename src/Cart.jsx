@@ -142,7 +142,7 @@ const Cart = () => {
         }
       };
 
-      const res = await axios.post(`${import.meta.env.VITE_API_BASE_URL || "${import.meta.env.VITE_API_BASE_URL || "http://localhost:5000"}"}/api/orders`, orderData);
+      const res = await axios.post(`${import.meta.env.VITE_API_BASE_URL || "http://localhost:5000"}/api/orders`, orderData);
       console.log("✅ Order Placed:", res.data);
 
       setShowCheckoutForm(false);

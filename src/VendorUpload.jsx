@@ -85,7 +85,7 @@ export default function VendorUpload() {
         vendorName: vendorName,
       };
 
-      await axios.post(`${import.meta.env.VITE_API_BASE_URL || "${import.meta.env.VITE_API_BASE_URL || "http://localhost:5000"}"}/api/vendor-items`, payload, {
+      await axios.post(`${import.meta.env.VITE_API_BASE_URL || "http://localhost:5000"}/api/vendor-items`, payload, {
         headers: { Authorization: `Bearer ${token.token}` },
       });
 
